@@ -6,5 +6,9 @@ Welcome to the Kaoses Tweaks wiki!
     - Added MCM Setting for another chance at marriage to allow enabling or disabling the tweak
     - MCM Settings Added for Debuging options
     - Another chance at marriage has a configurable time od days between attempts to restart courtship
+    - Added a new dynamic battle size tweak, which takes troop composition before battlestart and also during battle into consideration.    
+      Automatically adjusts Battle Size accordingly (crashes because of to big battlesize should mostly be gone).
+    - Added new battle morale effect modifier (if set to 0% will prevent troops from fleeing)
 
-I think I have fixed my oops that over wrote changes from Christian. 
+
+I think I have fixed my oops that over wrote changes from Christian. ;-)
