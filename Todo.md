@@ -13,6 +13,7 @@
 * Bow Prices not affected by price tweaks <-- need to check this
 * Error DoLoading : PrisonerImprisonment <-- not sure whats causing this
 * Party Size Updated But Not Effective <-- I need to verify can create the additional parties
+* need to apply weapon price tweaks to crafted weapons on craft
 
 
 ## Completed
