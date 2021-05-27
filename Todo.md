@@ -9,8 +9,10 @@
 * The naming of the multiplier for learning rate needs better naming
 * Add MCM setting to enable/disable Another chance at marriage
 
-
-
+## Bugs
+* Bow Prices not affected by price tweaks <-- need to check this
+* Error DoLoading : PrisonerImprisonment <-- not sure whats causing this
+* Party Size Updated But Not Effective <-- I need to verify can create the additional parties
 
 
 ## Completed
@@ -31,3 +33,4 @@
 * somehow reorganize cluttered settings (ongoing ...) (rework version 1 as of v2.0)
 * cause soldiers to either only die in battle (except Heroes ofc) or k/o only?
 * Possible to tweak death odds or capture return time (i.e. Dethert now takes longer to get back to Vlandria after ransom or escape)?
+* not compatible with Better Looting mod
