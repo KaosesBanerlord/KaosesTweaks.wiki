@@ -6,8 +6,6 @@
 * Implement version of kaoses wages
    * rework wage tweaks to be more granular/detailed (something in the direction kaoses went with his mod)
 * AI Lord party limit clan tier based (as player's limit) (check)
-* The naming of the multiplier for learning rate needs better naming
-* Add MCM setting to enable/disable Another chance at marriage
 
 ## Bugs
 * Bow Prices not affected by price tweaks <-- need to check this
@@ -18,6 +16,8 @@
 
 ## Completed
 * Party food consumption tweak - done v 2.0
+* The naming of the multiplier for learning rate needs better naming
+* Add MCM setting to enable/disable Another chance at marriage
 
 
 ### Under Consideration:
