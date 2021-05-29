@@ -18,6 +18,7 @@
 * Party food consumption tweak - done v 2.0
 * The naming of the multiplier for learning rate needs better naming
 * Add MCM setting to enable/disable Another chance at marriage
+* check battle size tweak (reinforcements/separate battles)
 
 
 ### Under Consideration:
@@ -29,8 +30,6 @@
 * tweaks for death, injury probability and healing rates ()
 * tweaks for execution's,, f.ex. relation change, cruelty, honor ()
 * check possibility of amount of corpses tweak
-* check battle size tweak (reinforcements/separate battles)
-* add presets, one with old defaults (was already done ??)
 * somehow reorganize cluttered settings (ongoing ...) (rework version 1 as of v2.0)
 * cause soldiers to either only die in battle (except Heroes ofc) or k/o only?
 * Possible to tweak death odds or capture return time (i.e. Dethert now takes longer to get back to Vlandria after ransom or escape)?
