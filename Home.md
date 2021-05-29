@@ -1,6 +1,15 @@
 Welcome to the Kaoses Tweaks wiki!
 
 ## Current changes
+-0.2.8
+    - Fixed bows not being affected by item tweaks Re-Enabled missing menu option
+    - Added option to unlock all crafting pieces on next game load
+    - Added code so crafted weapons should be affected by item tweaks
+
+- 0.2.7
+    - FIXED null reference crash for Patches\GetPersuasionTasksForCourtship
+    - Added another chance at marriage debug option and debug messages
+
 - 0.2.6
     - Cebullus Fix for Unlimited Wanderers Patch being applied multiple times
     - Added MCM Setting for another chance at marriage to allow enabling or disabling the tweak
@@ -9,7 +18,3 @@ Welcome to the Kaoses Tweaks wiki!
     - Added a new dynamic battle size tweak, which takes troop composition before battlestart and also during battle into consideration.    
       Automatically adjusts Battle Size accordingly (crashes because of to big battlesize should mostly be gone).
     - Added new battle morale effect modifier (if set to 0% will prevent troops from fleeing)
-
-
-I think I have fixed my oops that over wrote changes from Christian. 
-;-)
