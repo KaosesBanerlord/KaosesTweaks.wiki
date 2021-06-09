@@ -5,13 +5,9 @@
 
 * Implement version of kaoses wages
    * rework wage tweaks to be more granular/detailed (something in the direction kaoses went with his mod)
-* AI Lord party limit clan tier based (as player's limit) (check)
 
 ## Bugs
-* Bow Prices not affected by price tweaks <-- need to check this
 * Error DoLoading : PrisonerImprisonment <-- not sure whats causing this
-* Party Size Updated But Not Effective <-- I need to verify can create the additional parties
-* need to apply weapon price tweaks to crafted weapons on craft
 
 
 ## Completed
@@ -19,6 +15,11 @@
 * The naming of the multiplier for learning rate needs better naming
 * Add MCM setting to enable/disable Another chance at marriage
 * check battle size tweak (reinforcements/separate battles)
+* need to apply weapon price tweaks to crafted weapons on craft
+* Party Size Updated But Not Effective <-- Working
+* Bow Prices not affected by price tweaks <-- Fixed
+* AI Lord party limit clan tier based <- Working
+* not compatible with Better Looting <- Fixed
 
 
 ### Under Consideration:
@@ -33,4 +34,3 @@
 * somehow reorganize cluttered settings (ongoing ...) (rework version 1 as of v2.0)
 * cause soldiers to either only die in battle (except Heroes ofc) or k/o only?
 * Possible to tweak death odds or capture return time (i.e. Dethert now takes longer to get back to Vlandria after ransom or escape)?
-* not compatible with Better Looting mod
