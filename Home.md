@@ -1,6 +1,16 @@
 Welcome to the Kaoses Tweaks wiki!
 
 ## Current changes
+- 0.2.11
+    - Added setting to toggle battle reward patch or model
+
+
+- 0.2.10
+    - Fix for Party Speed patch crash
+- 0.2.9
+    - Added ammunition multipliers stack and price
+    - Add retirement modifier for villages.
+    - Added Kaoses Party Speed Mod
 -0.2.8
     - Fixed bows not being affected by item tweaks Re-Enabled missing menu option
     - Added option to unlock all crafting pieces on next game load
