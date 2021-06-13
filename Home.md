@@ -2,16 +2,16 @@ Welcome to the Kaoses Tweaks wiki!
 
 ## Current changes
 Bannerlord version 1.6.0 mod version 0.2.11
-    * Compiled against 1.6.0
-      * Change Settlement culture Updated
-      * On New Item Crafted Event Updated
-      * PrisonerImprisonmentTweak DailyTick updated Hero.AllAliveHeroes
-      * Another chance at marriage updated Another_chance_on_condition 
-      * Balancing tweaks UpdateVolunteersOfNotables Updated
-      * Character Development Model Updated CalculateLearningRate
-      * Smithing model updated GetSkillXpForSmithing renamed to GetSkillXpForSmithingInFreeBuildMode
-                              * GetSkillXpForSmithingInCraftingOrderMode Implemented
-      * Change KaosesPartySpeed back to a model instead of a patch due to crashes
+- Compiled against 1.6.0
+- Change Settlement culture Updated
+- On New Item Crafted Event Updated
+- PrisonerImprisonmentTweak DailyTick updated Hero.AllAliveHeroes
+- Another chance at marriage updated Another_chance_on_condition 
+- Balancing tweaks UpdateVolunteersOfNotables Updated
+- Character Development Model Updated CalculateLearningRate
+- Smithing model updated GetSkillXpForSmithing renamed to GetSkillXpForSmithingInFreeBuildMode
+    - GetSkillXpForSmithingInCraftingOrderMode Implemented
+- Change KaosesPartySpeed back to a model instead of a patch due to crashes
 
 - 0.2.11
     - Added setting to toggle battle reward patch or model
