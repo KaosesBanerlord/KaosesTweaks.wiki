@@ -1,6 +1,10 @@
 Welcome to the Kaoses Tweaks wiki!
 
 ## Current changes
+0.2.12
+ - Added PartyWageTweaksHarmonyEnabled currently set as not changeable for 1.6.0
+ - Added KingdomBalanceStrengthHarmonyEnabled only use so far with wage tweak patch to fix a crash
+
 Bannerlord version 1.6.0 mod version 0.2.11
 - Compiled against 1.6.0
 - Change Settlement culture Updated
